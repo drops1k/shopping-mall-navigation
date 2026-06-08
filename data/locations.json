@@ -1,0 +1,194 @@
+[
+  {
+    "id": "entrance",
+    "name": "Головний вхід",
+    "category": "Сервіс",
+    "floor": 1,
+    "nodeId": "entrance",
+    "description": "Точка старту маршруту — «Ви тут»"
+  },
+  {
+    "id": "shop-coffee",
+    "name": "Coffee House",
+    "category": "Кафе",
+    "floor": 1,
+    "nodeId": "shop-coffee",
+    "description": "Кав'ярня та десерти"
+  },
+  {
+    "id": "shop-clothes",
+    "name": "Fashion Point",
+    "category": "Одяг",
+    "floor": 1,
+    "nodeId": "shop-clothes",
+    "description": "Модний одяг та аксесуари"
+  },
+  {
+    "id": "shop-tech",
+    "name": "TechZone",
+    "category": "Електроніка",
+    "floor": 1,
+    "nodeId": "shop-tech",
+    "description": "Гаджети та техніка"
+  },
+  {
+    "id": "shop-sport",
+    "name": "SportMax",
+    "category": "Спорт",
+    "floor": 1,
+    "nodeId": "shop-sport",
+    "description": "Спортивний одяг та інвентар"
+  },
+  {
+    "id": "shop-food",
+    "name": "Food Court",
+    "category": "Кафе",
+    "floor": 2,
+    "nodeId": "shop-food",
+    "description": "Фуд-корт з 12 закладами"
+  },
+  {
+    "id": "shop-cinema",
+    "name": "Кінотеатр",
+    "category": "Розваги",
+    "floor": 2,
+    "nodeId": "shop-cinema",
+    "description": "8 залів, IMAX"
+  },
+  {
+    "id": "shop-kids",
+    "name": "Kids Land",
+    "category": "Розваги",
+    "floor": 2,
+    "nodeId": "shop-kids",
+    "description": "Іграшки та розваги для дітей"
+  },
+  {
+    "id": "shop-games",
+    "name": "Game Hall",
+    "category": "Розваги",
+    "floor": 2,
+    "nodeId": "shop-games",
+    "description": "Ігрові автомати та VR"
+  },
+  {
+    "id": "shop-books",
+    "name": "Книгарня",
+    "category": "Магазин",
+    "floor": 3,
+    "nodeId": "shop-books",
+    "description": "Книги, канцтовари"
+  },
+  {
+    "id": "shop-home",
+    "name": "Дім і сад",
+    "category": "Побут",
+    "floor": 3,
+    "nodeId": "shop-home",
+    "description": "Товари для дому"
+  },
+  {
+    "id": "shop-pharmacy",
+    "name": "Аптека 24/7",
+    "category": "Здоров'я",
+    "floor": 3,
+    "nodeId": "shop-pharmacy",
+    "description": "Ліки та косметика"
+  },
+  {
+    "id": "shop-bank",
+    "name": "Банк",
+    "category": "Послуги",
+    "floor": 3,
+    "nodeId": "shop-bank",
+    "description": "Відділення банку та банкомати"
+  },
+  {
+    "id": "shop-mini-flowers-f1",
+    "name": "Квіти",
+    "category": "Магазин",
+    "floor": 1,
+    "nodeId": "shop-mini-flowers-f1",
+    "description": "Квітковий кіоск"
+  },
+  {
+    "id": "shop-mini-watch-f1",
+    "name": "Годинники",
+    "category": "Магазин",
+    "floor": 1,
+    "nodeId": "shop-mini-watch-f1",
+    "description": "Годинники та аксесуари"
+  },
+  {
+    "id": "shop-mini-case-f1",
+    "name": "Чохли",
+    "category": "Магазин",
+    "floor": 1,
+    "nodeId": "shop-mini-case-f1",
+    "description": "Чохли для телефонів"
+  },
+  {
+    "id": "shop-mini-optic-f1",
+    "name": "Оптика",
+    "category": "Магазин",
+    "floor": 1,
+    "nodeId": "shop-mini-optic-f1",
+    "description": "Оптика"
+  },
+  {
+    "id": "shop-mini-gift-f1",
+    "name": "Сувеніри",
+    "category": "Магазин",
+    "floor": 1,
+    "nodeId": "shop-mini-gift-f1",
+    "description": "Сувенірна крамниця"
+  },
+  {
+    "id": "shop-mini-candy-f2",
+    "name": "Солодощі",
+    "category": "Магазин",
+    "floor": 2,
+    "nodeId": "shop-mini-candy-f2",
+    "description": "Солодощі та снеки"
+  },
+  {
+    "id": "shop-mini-tea-f2",
+    "name": "Чай",
+    "category": "Магазин",
+    "floor": 2,
+    "nodeId": "shop-mini-tea-f2",
+    "description": "Чай та кава"
+  },
+  {
+    "id": "shop-mini-vr-f2",
+    "name": "VR-зона",
+    "category": "Розваги",
+    "floor": 2,
+    "nodeId": "shop-mini-vr-f2",
+    "description": "VR-розваги"
+  },
+  {
+    "id": "shop-mini-popcorn-f2",
+    "name": "Попкорн",
+    "category": "Кафе",
+    "floor": 2,
+    "nodeId": "shop-mini-popcorn-f2",
+    "description": "Попкорн біля кіно"
+  },
+  {
+    "id": "shop-mini-cosmetic-f3",
+    "name": "Косметика",
+    "category": "Побут",
+    "floor": 3,
+    "nodeId": "shop-mini-cosmetic-f3",
+    "description": "Косметика"
+  },
+  {
+    "id": "shop-mini-bite-f3",
+    "name": "Снек-бар",
+    "category": "Кафе",
+    "floor": 3,
+    "nodeId": "shop-mini-bite-f3",
+    "description": "Швидкі перекуси"
+  }
+]

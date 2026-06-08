@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" role="img" aria-label="План 1 поверху">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a2433"/>
+      <stop offset="100%" stop-color="#121a24"/>
+    </linearGradient>
+  </defs>
+  <g id="layer-base">
+    <rect width="600" height="500" fill="url(#bg1)"/>
+    <text x="300" y="32" fill="#8b9cb3" font-size="18" font-weight="700" text-anchor="middle" font-family="Segoe UI, sans-serif">Поверх 1 · Магазини</text>
+    <rect x="35" y="50" width="530" height="415" rx="14" fill="#243044" stroke="#475569" stroke-width="2"/>
+    <g class="corridors">
+      <path d="M 300 430 L 300 365 L 300 110" fill="none" stroke="#5c6b82" stroke-width="36" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 130 300 L 470 300" fill="none" stroke="#5c6b82" stroke-width="36" stroke-linecap="round"/>
+      <path d="M 130 200 L 470 200" fill="none" stroke="#5c6b82" stroke-width="36" stroke-linecap="round"/>
+      <path d="M 190 110 L 410 110" fill="none" stroke="#5c6b82" stroke-width="36" stroke-linecap="round"/>
+      <path d="M 190 110 L 190 86" fill="none" stroke="#5c6b82" stroke-width="28" stroke-linecap="round"/>
+      <path d="M 300 110 L 300 86" fill="none" stroke="#5c6b82" stroke-width="28" stroke-linecap="round"/>
+      <path d="M 410 110 L 410 86" fill="none" stroke="#5c6b82" stroke-width="28" stroke-linecap="round"/>
+      <path d="M 230 300 L 230 278" fill="none" stroke="#5c6b82" stroke-width="22" stroke-linecap="round"/>
+      <path d="M 400 300 L 400 278" fill="none" stroke="#5c6b82" stroke-width="22" stroke-linecap="round"/>
+      <path d="M 230 200 L 230 178" fill="none" stroke="#5c6b82" stroke-width="22" stroke-linecap="round"/>
+      <path d="M 400 200 L 400 178" fill="none" stroke="#5c6b82" stroke-width="22" stroke-linecap="round"/>
+      <path d="M 300 365 L 356 365" fill="none" stroke="#5c6b82" stroke-width="22" stroke-linecap="round"/>
+    </g>
+    <g id="lift-1-f1">
+      <rect x="165" y="68" width="50" height="36" rx="6" fill="#14532d" stroke="#4ade80" stroke-width="1.5"/>
+      <text x="190" y="91" fill="#bbf7d0" font-size="12" font-weight="600" text-anchor="middle" font-family="Segoe UI, sans-serif">Ліфт</text>
+    </g>
+    <g id="esc-1-f1">
+      <rect x="275" y="62" width="50" height="36" rx="6" fill="#713f12" stroke="#facc15" stroke-width="1.5"/>
+      <text x="300" y="85" fill="#fef08a" font-size="11" font-weight="600" text-anchor="middle" font-family="Segoe UI, sans-serif">Ескал.</text>
+    </g>
+    <g id="stairs-1-f1">
+      <rect x="385" y="68" width="50" height="36" rx="6" fill="#334155" stroke="#94a3b8" stroke-width="1.5"/>
+      <text x="410" y="91" fill="#e2e8f0" font-size="12" font-weight="600" text-anchor="middle" font-family="Segoe UI, sans-serif">Сходи</text>
+    </g>
+  </g>
+  <g id="layer-shops">
+    <g id="shop-clothes">
+      <rect x="48" y="268" width="88" height="64" rx="8" fill="#1d4ed8" stroke="#60a5fa" stroke-width="2"/>
+      <text x="92" y="305" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" font-family="Segoe UI, sans-serif">Fashion</text>
+      <text x="92" y="322" fill="#bfdbfe" font-size="11" text-anchor="middle" font-family="Segoe UI, sans-serif">Point</text>
+    </g>
+    <g id="shop-coffee">
+      <rect x="464" y="268" width="88" height="64" rx="8" fill="#1d4ed8" stroke="#60a5fa" stroke-width="2"/>
+      <text x="508" y="305" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" font-family="Segoe UI, sans-serif">Coffee</text>
+      <text x="508" y="322" fill="#bfdbfe" font-size="11" text-anchor="middle" font-family="Segoe UI, sans-serif">House</text>
+    </g>
+    <g id="shop-sport">
+      <rect x="48" y="168" width="88" height="58" rx="8" fill="#1d4ed8" stroke="#60a5fa" stroke-width="2"/>
+      <text x="92" y="202" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" font-family="Segoe UI, sans-serif">SportMax</text>
+    </g>
+    <g id="shop-tech">
+      <rect x="464" y="168" width="88" height="58" rx="8" fill="#1d4ed8" stroke="#60a5fa" stroke-width="2"/>
+      <text x="508" y="202" fill="#fff" font-size="14" font-weight="600" text-anchor="middle" font-family="Segoe UI, sans-serif">TechZone</text>
+    </g>
+    <g id="shop-mini-flowers-f1" class="mini-shop">
+      <rect x="204" y="256" width="52" height="36" rx="6" fill="#2563eb" stroke="#93c5fd" stroke-width="1.5"/>
+      <text x="230" y="278" fill="#fff" font-size="10" font-weight="600" text-anchor="middle" font-family="Segoe UI, sans-serif">Квіти</text>
+    </g>
+    <g id="shop-mini-watch-f1" class="mini-shop">
+      <rect x="374" y="256" width="52" height="36" rx="6" fill="#2563eb" stroke="#93c5fd" stroke-width="1.5"/>
+      <text x="400" y="278" fill="#fff" font-size="10" font-weight="600" text-anchor="middle" font-family="Segoe UI, sans-serif">Годинн.</text>
+    </g>
+    <g id="shop-mini-case-f1" class="mini-shop">
+      <rect x="204" y="156" width="52" height="36" rx="6" fill="#2563eb" stroke="#93c5fd" stroke-width="1.5"/>
+      <text x="230" y="178" fill="#fff" font-size="10" font-weight="600" text-anchor="middle" font-family="Segoe UI, sans-serif">Чохли</text>
+    </g>
+    <g id="shop-mini-optic-f1" class="mini-shop">
+      <rect x="374" y="156" width="52" height="36" rx="6" fill="#2563eb" stroke="#93c5fd" stroke-width="1.5"/>
+      <text x="400" y="178" fill="#fff" font-size="10" font-weight="600" text-anchor="middle" font-family="Segoe UI, sans-serif">Оптика</text>
+    </g>
+    <g id="shop-mini-gift-f1" class="mini-shop">
+      <rect x="356" y="348" width="52" height="36" rx="6" fill="#2563eb" stroke="#93c5fd" stroke-width="1.5"/>
+      <text x="382" y="370" fill="#fff" font-size="10" font-weight="600" text-anchor="middle" font-family="Segoe UI, sans-serif">Сувеніри</text>
+    </g>
+    <g id="entrance">
+      <path d="M 268 448 L 332 448 L 332 428 L 300 398 L 268 428 Z" fill="#15803d" stroke="#86efac" stroke-width="2"/>
+      <text x="300" y="438" fill="#fff" font-size="14" font-weight="700" text-anchor="middle" font-family="Segoe UI, sans-serif">ВХІД</text>
+    </g>
+  </g>
+</svg>
